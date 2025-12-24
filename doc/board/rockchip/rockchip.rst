@@ -284,8 +284,8 @@ To build rk3528 boards:
 
 .. code-block:: bash
 
-        export BL31=../rkbin/bin/rk35/rk3528_bl31_v1.18.elf
-        export ROCKCHIP_TPL=../rkbin/bin/rk35/rk3528_ddr_1056MHz_v1.10.bin
+        export BL31=../rkbin/bin/rk35/rk3528_bl31_v1.20.elf
+        export ROCKCHIP_TPL=../rkbin/bin/rk35/rk3528_ddr_1056MHz_v1.11.bin
         make generic-rk3528_defconfig
         make CROSS_COMPILE=aarch64-linux-gnu-
 
